@@ -213,7 +213,7 @@ export const virtualUsersPortfolioArgsSchema = z.object({
   includeExplorerUrls: z.boolean().default(false),
 });
 
-// Address book and bundle schemas — these routes also accept Starknet and Tron
+// Address book and bundle schemas — these routes also accept Tron
 // addresses, so the API checks the format. Addresses and bundle ids end up in the
 // URL path, so they are checked as path segments.
 const savedAddressSchema = pathSegmentSchema('address');
