@@ -23,7 +23,7 @@ export const hasDuplicates = (arr: string[]) => arr.length !== new Set(arr.map((
 // are case-insensitive.
 export const hasDuplicateAddresses = (addresses: string[]): boolean => new Set(addresses).size !== addresses.length;
 
-// EVM addresses are lowercased; others (Solana, Tron, Starknet) are kept as given.
+// EVM addresses are lowercased; others (Solana, Tron) are kept as given.
 export function normalizeAddress(address: string): string {
   const evm = normalizeEVMAddress(address);
   return isEVMAddress(evm) ? evm : address;

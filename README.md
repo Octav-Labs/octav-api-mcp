@@ -420,7 +420,7 @@ The server accepts two address formats:
 - **EVM addresses**: `0x` followed by 40 hex characters (Ethereum, Polygon, Arbitrum, Base, etc.)
 - **Solana addresses**: 32-44 character base58 strings
 
-The address book and bundle tools also accept Starknet and Tron addresses.
+The address book and bundle tools also accept Tron addresses.
 
 ## Response Format
 

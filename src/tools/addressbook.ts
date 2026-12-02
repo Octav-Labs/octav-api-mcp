@@ -38,7 +38,7 @@ export const addAddressBookEntries = {
     name: 'octav_add_address_book_entries',
     title: 'Add Address Book Entries',
     description:
-      'Save addresses (EVM, Solana, Starknet, or Tron) to the address book, each with an optional label. An address already in the book keeps its existing label; use octav_rename_address_book_entry to change it. Accounts without a paid plan can save up to 50 addresses. Returns the full address book. Costs 1 credit.',
+      'Save addresses (EVM, Solana, or Tron) to the address book, each with an optional label. An address already in the book keeps its existing label; use octav_rename_address_book_entry to change it. Accounts without a paid plan can save up to 50 addresses. Returns the full address book. Costs 1 credit.',
     inputSchema: {
       type: 'object',
       properties: {
