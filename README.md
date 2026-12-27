@@ -8,6 +8,8 @@
 ```
 # Octav API MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-octav-labs-octav-api-mcp-92dd46c9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-octav-labs-octav-api-mcp-92dd46c9)
+
 MCP (Model Context Protocol) server for the [Octav](https://octav.fi) cryptocurrency portfolio tracking API. This server enables LLM agents to query portfolio data, transaction history, net worth, and historical snapshots across 20+ blockchains.
 
 ## Features
